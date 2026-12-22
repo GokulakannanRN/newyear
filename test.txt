@@ -1,2 +1,2 @@
 Hello,
-This is devops class.
+This is AWS class.
